@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Secretos ---
+# La IP, el usuario y la contraseña de la cámara y la API key de Gemini van en variables de entorno,
+# pero por si alguna vez se pasan a un archivo .env
+.env
+.env.*
+
+# --- Datos personales (cada uno genera los suyos al usar el programa) ---
+registro_comidas.xlsx
+configuracion.json
+metricas.csv
+# Último cuadro que se mandó a Claude: es una foto de la cámara
+frame_claude.jpg
+
+# --- Documentos ---
+MorfIA_Trabajo_de_Investigacion.docx
+
+# --- Archivos que el programa genera solo ---
+respuesta*.wav
+aviso_procesando.wav
+*_voz.mp3
+muestras_voz/
+frases_voz/
+morfia.ico
+
+# --- Copia de la versión anterior (ahora el historial lo guarda git) ---
+_respaldo_antes_de_voz/
+
+# --- Archivos temporales de Office (cuando el Excel o el Word están abiertos) ---
+~$*
+
+# --- Configuración local de Claude Code ---
+.claude/settings.local.json
+
+# --- Sistema ---
+Thumbs.db
+desktop.ini

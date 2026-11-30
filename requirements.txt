@@ -1,0 +1,12 @@
+opencv-python
+numpy
+Pillow
+customtkinter
+openpyxl
+pydantic
+google-genai
+gTTS
+edge-tts
+SpeechRecognition
+sounddevice
+rtsp-backchannel
